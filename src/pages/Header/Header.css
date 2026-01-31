@@ -1,0 +1,13 @@
+.header_main {
+    display: flex;
+    align-items: center;
+}
+
+.header_main-logo{
+    width: 50px;
+    height: 50px;
+}
+
+.gear_icon {
+margin-right: 50px;
+}

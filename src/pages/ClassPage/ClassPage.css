@@ -1,0 +1,12 @@
+.class-page {
+    min-height: 600px;
+    padding: 24px;
+}
+
+.classpage_content{
+    padding: 0 48px;
+}
+
+.classpage_breadcrumb {
+    margin: 16px 0;
+}

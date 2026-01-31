@@ -1,0 +1,12 @@
+.targetpage_content{
+    padding: 0 48px;
+}
+
+.targetpage_breadcrumb {
+    margin: 16px 0;
+}
+
+.targetpage {
+    min-height: 600px;
+    padding: 24px;
+}
